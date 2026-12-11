@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Project</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Sixtyfour+Convergence&family=Qwigley&display=swap" rel="stylesheet">
+
+
+<style>
+
+*{
+    box-sizing: border-box;
+}
+
+
+body {
+    background: white;
+    font-family: "Times New Roman", serif;
+    font-size: 9px;
+    color: #10264d;
+}
+
+
+.container {
+    width: 360px;
+    margin: 50px auto;
+    padding: 4px;
+    border: 1.5px solid red;
+    border-radius: 9px;
+    background: #f5faff;
+}
+
+
+/* HEADER */
+.header {
+    height: 46px;
+    background: #83c9f1;
+    text-align: center;
+    padding: 5px;
+}
+
+
+.header h1 {
+    margin: 0;
+    font-family: "Sixtyfour Convergence", sans-serif;
+    font-size: 22px;
+    color: #d94e58;
+    text-decoration: underline;
+    text-decoration-color: blue;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+
+/* INFORMATION */
+.information {
+    height: 37px;
+    background: #fff3c7;
+    padding: 10px 7px;
+    color: #301c15;
+    font-weight: bold;
+
+}
+
+
+.information label {
+    color: red;
+}
+
+
+.information input {
+    width: 57px;
+    height: 16px;
+    font-size: 9px;
+}
+
+
+.information button {
+    background: #2196e8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 7px;
+    font-weight: bold;
+    box-shadow: 1px 2px 3px #888;
+}
+
+
+/* TITLE */
+.title {
+    height: 88px;
+    background: #dce9fa;
+    text-align: center;
+    padding-top: 8px;
+}
+
+
+.title h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+    letter-spacing: 9px;
+    color: #102750;
+    text-decoration: underline;
+    margin: 0;
+}
+
+
+.title p {
+    font-family: "Qwigley", cursive;
+    font-size: 13px;
+    color: #102750;
+    margin: 0;
+}
+
+
+/* FIELDSET */
+fieldset {
+    margin: 9px 5px;
+    border-radius: 9px;
+    padding: 12px 10px;
+}
+
+
+legend {
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    border-radius: 8px;
+    padding: 4px 10px;
+}
+
+
+/* YOUR DETAILS */
+.details {
+    height: 114px;
+    background: #e2f8e1;
+    border: 2px solid green;
+    box-shadow: 2px 3px 4px #888;
+}
+
+
+.details legend {
+    background: #279b13;
+}
+
+
+/* QUESTIONS */
+.questions {
+    height: 215px;
+    background: #fff0df;
+    border: 2px solid #ed9e27;
+    box-shadow: 2px 3px 4px #888;
+}
+
+
+.questions legend {
+    background: #f39a08;
+}
+
+
+/* FORM */
+.group {
+    margin-bottom: 7px;
+}
+
+
+input[type="radio"] {
+    margin: 0 2px 0 0;
+    vertical-align: middle;
+}
+
+
+select {
+    font-size: 8px;
+    height: 16px;
+}
+
+
+textarea {
+    width: 255px;
+    height: 49px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    resize: both;
+}
+
+
+/* TUESDAY AND WEDNESDAY RED */
+.red-day {
+    color: red;
+}
+
+
+/* BOTTOM */
+.bottom {
+    background: #dce9fa;
+    padding: 6px;
+}
+
+
+.bottom a {
+    font-weight: bold;
+    color: blue;
+}
+
+
+/* SUBMIT BUTTON */
+.submit {
+    background: #279b13;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    margin-top: 5px;
+    font-family: "Times New Roman", serif;
+    font-size: 9px;
+    font-weight: bold;
+    box-shadow: 1px 2px 3px #888;
+    cursor: pointer;
+}
+
+/* SURVEY SUMMARY */
+.summary {
+    background: #f5faff;
+    padding: 8px 2px;
+}
+
+.summary-title {
+    background: #dce9fa;
+    text-align: center;
+    padding: 8px;
+}
+
+.summary-title h2 {
+    font-size: 30px;
+    margin: 0;
+    color: #102750;
+}
+
+.summary h3 {
+    font-size: 14px;
+}
+
+.summary p {
+    font-size: 11px;
+    margin: 10px 0;
+}
+
+.header h1:active {
+    text-decoration-color: red;
+}
+
+input[name="gender"]:checked + label {
+    color: green;
+    font-weight: bold;
+}
+
+
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="container" id="top">
+
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>CSS Project</h1>
+    </div>
+
+
+    <!-- INFORMATION -->
+    <div class="information">
+
+
+        <label>Name:</label>
+        <input type="text" name="name">
+
+
+        <label>Major:</label>
+        <input type="text" name="major">
+
+
+
+
+
+        <button id="button1" type="button" >Submit your Information</button> 
+        <p id="demo"></p><p id="demo2"></p>
+
+    </div>
+
+
+    <!-- SURVEY TITLE -->
+    <div class="title">
+        <h2>Survey Form</h2>
+        <p>Please fill the form as best as you can! Following all the CSS rules. Thank you so much. GPA is always.</p>
+    </div>
+
+
+    <form action="#" method="get">
+
+
+        <!-- YOUR DETAILS -->
+        <fieldset class="details" id="details">
+
+
+            <legend>Your Details:</legend>
+
+
+            <div class="group">
+                <b>Email:</b>
+                <input type="email" name="email" required>
+                <p id="demo3"></p>
+            </div>
+
+
+        <div class="group">
+    <b>Gender:</b>
+
+    <input type="radio" name="gender" value="female" id="female">
+    <label for="female">Female</label>
+
+    <input type="radio" name="gender" value="male" id="male">
+    <label for="male">Male</label>
+</div>
+
+
+            <div class="group">
+                <b>Grade:</b>
+
+
+                <select name="grade">
+                    <option>Freshman</option>
+                    <option>Sophomore</option>
+                    <option>Junior</option>
+                    <option>Senior</option>
+
+                </select>
+            </div>
+
+
+        </fieldset>
+
+
+        <!-- QUESTIONS -->
+        <fieldset class="questions">
+
+
+            <legend>Questions:</legend>
+
+
+            <div class="group">
+                <b>How is your semester going?</b>
+
+
+                <select name="semester">
+                    <option>Best</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Bad</option>
+                </select>
+            </div>
+
+
+            <div class="group">
+                <b>What class are you struggling with?</b>
+                <br><br>
+
+
+                <input type="radio" name="class" value="web">
+                Web
+
+
+                <input type="radio" name="class" value="python">
+                Python
+
+
+                <input type="radio" name="class" value="english">
+                English
+
+
+                <input type="radio" name="class" value="math">
+                Math
+            </div>
+
+
+            <div class="group">
+                <b>What day do you like the most?</b>
+                <br><br>
+
+
+                <input type="radio" name="day" value="monday">
+                Monday
+
+
+                <input type="radio" name="day" value="tuesday">
+                <span class="red-day">Tuesday</span>
+
+
+                <input type="radio" name="day" value="wednesday">
+                <span class="red-day">Wednesday</span>
+
+
+                <input type="radio" name="day" value="thursday">
+                Thursday
+
+
+                <input type="radio" name="day" value="friday">
+                Friday
+            </div>
+
+
+            <div class="group">
+                <b>Comments</b>
+                <br><br>
+
+
+                <textarea name="comments"></textarea>
+
+                <p id="day-result"></p>
+                        <p id="semester-result"></p>
+                        <p id="subject-result"></p>
+            </div>
+
+
+        </fieldset>
+
+
+        <!-- BOTTOM -->
+        <div class="bottom">
+            <a href="#top">Go to the Top</a>
+        </div>
+
+
+        <!-- SUBMIT REVIEW -->
+        <button type="submit" class="submit">
+            Submit review
+        </button>
+
+
+
+
+    </form>
+
+
+</div>
+
+
+
+
+<script>
+    
+// FAVORITE DAY
+document.querySelectorAll('input[name="day"]').forEach(function(day) {
+    day.addEventListener("change", function() {
+        document.getElementById("day-result").textContent =
+            "You selected " + this.value + "!";
+    });
+});
+
+// SEMESTER
+document.querySelector('select[name="semester"]').addEventListener("change", function() {
+    document.getElementById("semester-result").textContent =
+        "Your semester evaluation: " + this.value;
+});
+
+// STRUGGLING SUBJECT
+document.querySelectorAll('input[name="class"]').forEach(function(subject) {
+    subject.addEventListener("change", function() {
+        let selected = document.querySelectorAll('input[name="class"]:checked');
+        let result = [];
+
+        selected.forEach(function(item) {
+            result.push(item.value);
+        });
+
+        document.getElementById("subject-result").textContent =
+            result.length > 0
+            ? "You selected " + result.join(", ") + " subject."
+            : "";
+    });
+});
+</script>
+
+
+
+
+    <!-- SURVEY SUMMARY -->
+    <div class="summary" id="summary">
+
+        <div class="summary-title">
+            <h2>Survey Summary</h2>
+        </div>
+
+        <h3>Congratulation, you get the bonus!</h3>
+
+        <p>Name: <span id="showName"></span></p>
+        <p>Major: <span id="showMajor"></span></p>
+        <p>Email: <span id="showEmail"></span></p>
+        <p>Gender: <span id="showGender"></span></p>
+        <p>Grade: <span id="showGrade"></span></p>
+        <p>Semester: <span id="showSemester"></span></p>
+        <p>Subjects: <span id="showSubjects"></span></p>
+        <p>Favorite day: <span id="showDay"></span></p>
+        <p>Comments: <span id="showComments"></span></p>
+
+        <p>Survey submitted successfully!</p>
+
+        <script>
+document.querySelector("form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let name = document.querySelector('[name="name"]').value;
+    let major = document.querySelector('[name="major"]').value;
+    let email = document.querySelector('[name="email"]').value;
+
+
+    let gender = document.querySelector('[name="gender"]:checked');
+    let grade = document.querySelector('[name="grade"]').value;
+    let semester = document.querySelector('[name="semester"]').value;
+    let subject = document.querySelector('[name="class"]:checked');
+    let day = document.querySelector('[name="day"]:checked');
+    let comments = document.querySelector('[name="comments"]').value;
+
+
+    document.getElementById("showName").textContent = name;
+    document.getElementById("showMajor").textContent = major;
+    document.getElementById("showEmail").textContent = email;
+    document.getElementById("showGender").textContent =
+        gender ? gender.value : "";
+    document.getElementById("showGrade").textContent = grade;
+    document.getElementById("showSemester").textContent = semester;
+    document.getElementById("showSubjects").textContent =
+        subject ? subject.value : "";
+    document.getElementById("showDay").textContent =
+        day ? day.value : "";
+    document.getElementById("showComments").textContent = comments;
+});
+</script>
+
+    </div>
+
+    
+
+    <script>
+document.querySelector("#button1").addEventListener("click", function() {
+
+    let name = document.getElementsByName("name")[0].value;
+    let major = document.getElementsByName("major")[0].value;
+
+    if (name === "" || major === "") {
+        alert("Please enter your name and major.");  
+    } else {        
+        document.getElementById("demo").innerHTML = name;
+         document.getElementById("demo2").innerHTML = major;
+
+    }
+
+});
+</script>
+
+
+</body>
+</html>
